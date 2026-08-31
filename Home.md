@@ -1,7 +1,9 @@
 # Contexto
 taller de diagrama de clases
-# Integrante
-juan valencia / cod: 2220242041
-daniel ayala / cod: 
-Laura Ramirez / cod: 
+# Integrantes
+|Nombres|Codigo|
+juan valencia  2220242041
+daniel ayala  |2220251089| 
+| Laura Ramirez | 2220242006 | 
+|---|---|
 
