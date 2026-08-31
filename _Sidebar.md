@@ -1,3 +1,3 @@
 ## Diagramas
-- [Diagrama robot] (link)
-- [Diagrama tienda] (link)
+- [Diagrama robot] (Robot)
+- [Diagrama tienda] (Tienda)
